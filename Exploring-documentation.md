@@ -12,3 +12,6 @@ The toy apps showed there (bitbucket repository) even if they have some years ca
 [https://www.adelton.com/webauthinfra/develop-and-test-with-webauthinfra-text](https://www.adelton.com/webauthinfra/develop-and-test-with-webauthinfra-text)
 
 [https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.2/html/securing_applications_and_services_guide/saml_2#mod_auth_mellon](https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.2/html/securing_applications_and_services_guide/saml_2#mod_auth_mellon)
+
+## Playing with tho configuration
+[https://bgstack15.wordpress.com/2016/03/24/adding-adfs-integration-to-apache/](https://bgstack15.wordpress.com/2016/03/24/adding-adfs-integration-to-apache/)
