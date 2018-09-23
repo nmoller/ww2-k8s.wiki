@@ -37,3 +37,6 @@ That's the implementation of the stuff from
 [http://www.cascadia-analytics.com/docs/user2018-docker-r-tutorial-slides.pdf](http://www.cascadia-analytics.com/docs/user2018-docker-r-tutorial-slides.pdf)
 
 ... the presentation goes from the very begging of containers to what could be useful in the authentication context.
+
+[https://www.unicon.net/about/blogs/unicon-iam-docker-images](https://www.unicon.net/about/blogs/unicon-iam-docker-images)
+The images provided there could help to develop the desired infrastructure.
