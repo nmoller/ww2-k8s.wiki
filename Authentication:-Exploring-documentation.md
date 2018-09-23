@@ -44,3 +44,6 @@ The images provided there could help to develop the desired infrastructure.
 [https://apereo.github.io/2017/08/24/tip-docker-container-to-host/](https://apereo.github.io/2017/08/24/tip-docker-container-to-host/)
 
 Another stack ready to go.
+
+[https://www.adelton.com/webauthinfra/develop-and-test-with-webauthinfra-text](https://www.adelton.com/webauthinfra/develop-and-test-with-webauthinfra-text)
+
