@@ -47,4 +47,27 @@ the rest of htdocs doesn’t change that much — it is only read
 
 webwebwork/webwork2/htdocs/DATA is modified by OPL-update but not by the webserver it should be persisted if the webwork-open-problem-library is persisted. 
 
+The session key is maintained in the database in the table:  courseName_key 
+The record contains the session key and a timestamp.  The validity of the session_key expires after 20 minutes
+or so (set in defaults.config I believe and overRides in localOverRides.conf)
+
+Database tables are described in webwork2/lib/WeBWorK/DB/Record
+For historical reasons each course has it’s own collection of tables hence the table names are prefixed by courseName…
+
+The password is only used when initializing a session and after that the session key is passed either in a post command
+or in the url for GET (restful) request.  This protects the password somewhat.  
+
+I think the logs should be persisted.  
+The htdocs/tmp (or /var/webwork/tmp ) is where the links for equations (when using the images mode) and auxiliary .png files are stored for each course.
+It is probably wise to preserve that for now, but it is essentially a cache — so the files are recreated if they are missing. Recreating the files 
+(or the links to other files) could slow things down slightly but it’s not a bit deal.  If a swap occurs between the time that a tmp file or file link is created
+and the time the browser sends a request for it there might be a problem — which would disappear if the problem page were refreshed. 
+
+Nearly all of the directories are aliased in site.conf
+
+e.g. the logs directory, the htdocs directory, the htdocs/tmp directory etc. etc.
+
+So instead of rearranging directories you can just change the pointers in site.conf
+This might make some things more compatible with existing setups.
+
 :bulb: I think the basics to shared and persistent data is there (the pv-pvc and their mounting in the container of the deployment) as the mechanism if the need to bootstrap some of them with some data and permissions handling.
