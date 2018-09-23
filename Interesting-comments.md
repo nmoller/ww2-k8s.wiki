@@ -26,3 +26,5 @@ These are the folder where data is stored by the server (and they are owned by t
 the rest of htdocs doesn’t change that much — it is only read
 
 webwebwork/webwork2/htdocs/DATA is modified by OPL-update but not by the webserver it should be persisted if the webwork-open-problem-library is persisted. 
+
+:bulb: I think the basic to shared and persistent data is there (the pv-pvc and their mounting in the container of the deployment) as the mechanism if the need to bootstrap some of them with some data and permissions handling.
