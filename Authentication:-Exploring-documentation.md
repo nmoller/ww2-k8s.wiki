@@ -28,3 +28,7 @@ Saml integration in openshift.
 [https://medium.com/ucl-api/adventures-in-shibboleth-and-nginx-part-2-of-2-6455a7f1d026](https://medium.com/ucl-api/adventures-in-shibboleth-and-nginx-part-2-of-2-6455a7f1d026)
 
 That'll break the principle one process per container... but maybe some way to run a nginx sidecar somehow. 
+
+## Another stuff
+[https://github.com/scottcame/shiny-docker-demo/tree/master/docker](https://github.com/scottcame/shiny-docker-demo/tree/master/docker)
+That's the implementation of the stuff form [http://www.cascadia-analytics.com/docs/user2018-docker-r-tutorial-slides.pdf](http://www.cascadia-analytics.com/docs/user2018-docker-r-tutorial-slides.pdf)... the presentation goes from the very begging of containers to what could be useful in the authentication context.
