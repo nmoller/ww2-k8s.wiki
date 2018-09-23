@@ -39,6 +39,7 @@ That's the implementation of the stuff from
 ... the presentation goes from the very begging of containers to what could be useful in the authentication context.
 
 [https://www.unicon.net/about/blogs/unicon-iam-docker-images](https://www.unicon.net/about/blogs/unicon-iam-docker-images)
+
 The images provided there could help to develop the desired infrastructure.
 
 [https://apereo.github.io/2017/08/24/tip-docker-container-to-host/](https://apereo.github.io/2017/08/24/tip-docker-container-to-host/)
