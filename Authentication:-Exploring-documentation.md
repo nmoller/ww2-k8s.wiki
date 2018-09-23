@@ -29,7 +29,7 @@ Saml integration in openshift.
 
 That'll break the principle one process per container... but maybe some way to run a nginx sidecar somehow. 
 
-## Another stuff
+## That could be helpful in the way
 [https://github.com/scottcame/shiny-docker-demo/tree/master/docker](https://github.com/scottcame/shiny-docker-demo/tree/master/docker)
 
 That's the implementation of the stuff from 
@@ -42,4 +42,5 @@ That's the implementation of the stuff from
 The images provided there could help to develop the desired infrastructure.
 
 [https://apereo.github.io/2017/08/24/tip-docker-container-to-host/](https://apereo.github.io/2017/08/24/tip-docker-container-to-host/)
+
 Another stack ready to go.
