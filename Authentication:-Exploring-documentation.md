@@ -31,4 +31,9 @@ That'll break the principle one process per container... but maybe some way to r
 
 ## Another stuff
 [https://github.com/scottcame/shiny-docker-demo/tree/master/docker](https://github.com/scottcame/shiny-docker-demo/tree/master/docker)
-That's the implementation of the stuff form [http://www.cascadia-analytics.com/docs/user2018-docker-r-tutorial-slides.pdf](http://www.cascadia-analytics.com/docs/user2018-docker-r-tutorial-slides.pdf)... the presentation goes from the very begging of containers to what could be useful in the authentication context.
+
+That's the implementation of the stuff from 
+
+[http://www.cascadia-analytics.com/docs/user2018-docker-r-tutorial-slides.pdf](http://www.cascadia-analytics.com/docs/user2018-docker-r-tutorial-slides.pdf)
+
+... the presentation goes from the very begging of containers to what could be useful in the authentication context.
