@@ -23,3 +23,8 @@ Saml integration in openshift.
 
 ## Playing with the configuration
 [https://bgstack15.wordpress.com/2016/03/24/adding-adfs-integration-to-apache/](https://bgstack15.wordpress.com/2016/03/24/adding-adfs-integration-to-apache/)
+
+## Running shid + nginx
+[https://medium.com/ucl-api/adventures-in-shibboleth-and-nginx-part-2-of-2-6455a7f1d026](https://medium.com/ucl-api/adventures-in-shibboleth-and-nginx-part-2-of-2-6455a7f1d026)
+
+That'll break the principle one process per container... but maybe some way to run a nginx sidecar somehow. 
