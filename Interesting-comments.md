@@ -13,6 +13,26 @@ I have been wanting to move our instances for a long time, but we have some chal
 
 ### Tani
 
+I am quite interested in seeing if it is feasible to set up WW inside a Docker/Kubernetes setup (or maybe the Red Hat alternatives) for production use (starting in February 2019). However, getting a container based solution running by then is far less critical than getting a production system up even if it needs to be either a physical server or a VM in the short term. Like Pan, I expect to need to integrate with Shibboleth for SSO integration, so that could also be an issue which could delay a container based approach in the short term. 
+
+#### Some related thoughts:
+
+The biggest technical challenge in the short term is probably the shared data/files which are not in the database. It seems that that is what Pan addressed (but much of what he wrote is still gibberish to me).
+
+I recalled and found two forum threads about clustering, and Danny Glin seems to be the "expert" in terms of having an operational WW cluster with redundancy/fail-over. His experience and thoughts may help in determining how to handle these issues in a Docker/Kubernetes approach.
+
+http://webwork.maa.org/moodle/mod/forum/discuss.php?d=548
+http://webwork.maa.org/moodle/mod/forum/discuss.php?d=4350
+
+Over time, it seems to me that WW probably needs to subdivided into smaller pieces for efficient scaling. Some things which can probably be moved out of the main web-facing WW container (the only handling web requests) in the future are:
+
+* PDF file generation (can be asynchronous, and if offloaded from the main container - the container may be able to exclude LaTeX and cut down on its size)
+* serving static files - there is something on the Wiki, if I recall, about using a different webserver (not the one interfacing to the main WW Perl code) to handle that.
+* Problem rendering - Mike mentioned there being hooks to do this in the first thread listed above. This could certainly reduce load on web-facing containers and transfer it to back-end containers.
+* Assignment initialization - I'm pretty sure I recall that this was mentioned as a bottleneck when WW systems are under load in time-dependent settings, so if in a clustered setting this could be farmed out to containers which are not public web-servers, it may help in performance.
+* I'm sure that Mike and others may have additional ideas of parts of the workflow which can be split off the web-facing container.
+
+
 ### Mike
 
 These are the folder where data is stored by the server (and they are owned by the server in most installations)
